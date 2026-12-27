@@ -9,6 +9,7 @@ numpy==2.5.5
 packaging==26.4
 pillow==13.0.0
 pluggy==1.7.0
+pygame-ce==2.5.9
 Pygments==2.21.1
 pyparsing==3.3.4
 pytest==9.2.0

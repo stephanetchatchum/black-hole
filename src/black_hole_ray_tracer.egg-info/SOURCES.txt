@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/black_hole_ray_tracer.egg-info/PKG-INFO
+src/black_hole_ray_tracer.egg-info/SOURCES.txt
+src/black_hole_ray_tracer.egg-info/dependency_links.txt
+src/black_hole_ray_tracer.egg-info/top_level.txt
+src/blackhole/__init__.py
+src/blackhole/config.py
+src/blackhole/main.py
+src/blackhole/camera/__init__.py
+src/blackhole/engine/__init__.py
+src/blackhole/engine/application.py
+src/blackhole/physics/__init__.py
+src/blackhole/raytracing/__init__.py
+src/blackhole/simulation/__init__.py
+src/blackhole/visualization/__init__.py
